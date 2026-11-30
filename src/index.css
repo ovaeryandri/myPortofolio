@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        background-color: #030712; /* Hitam pekat kebiruan (gray-950) */
+        color: #f8fafc;
+    }
+}
